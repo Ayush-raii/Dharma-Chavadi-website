@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Dharma Chavadi Official</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <section class="sub-header">
+       <nav>
+          <a href="index.html"><img src="newlogo2.png" ></a>
+          <!-- BAR (Open Menu) -->
+<i class="fa-solid fa-bars" onclick="showMenu()"></i>
+
+<!-- NAV LINKS -->
+<div class="nav-links" id="navLinks">
+  <ul>
+   <li><a href="index.html">HOME</a></li>
+    <li><a href="oldsana.html">OLD SANA</a></li>
+    <li><a href="images.html">IMAGES</a></li>
+    <li><a href="yearlycal.html">YEARLY CALENDER</a></li>
+    <li><a href="">SPECIAL OCCASIONS</a></li>
+  </ul>
+</div>
+
+<!-- CROSS (Close Menu) - OUTSIDE -->
+<i class="fa-solid fa-xmark" onclick="hideMenu()" id="closeBtn"></i>
+
+       </nav>
+
+    <div class="text-box">
+        <h1> Adve Aranthade Dharma Chavadi</h1>
+    </div>
+
+    </section>
+
+    <!---old sana content-->
+    <section class="oldsana">
+        <div class="row">
+               <div class="about-col">
+                    <h1>JUMADHI BANTA MAISANDHAYA DHAIVASTHANA</h1>
+                    <p>This is before dharma chavadi was created </p>
+                    <a href="images.html" class="hero-btn red-btn">EXPLORE NOW</a>
+                  <img src="oldsanaimg-body.jpg" >
+                 </div>
+        
+    </section>
+
+
+    <!-----javascript for toggle----->
+<script>
+    var navLinks = document.getElementById("navLinks");
+var closeBtn = document.getElementById("closeBtn");
+
+function showMenu(){
+  navLinks.style.right = "0";
+  closeBtn.classList.add("show");
+}
+
+function hideMenu(){
+  navLinks.style.right = "-200px";
+  closeBtn.classList.remove("show");
+}
+
+</script>
+
+
+    
+</body>
+</html>
